@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_customer_count",
+  "source_file": "Customer_Count.sql",
+  "source_blob_sha": "927a602fd194c5dc7528394c41caa80a46f0b5f3",
+  "source_commit": "be2d94ccc5bf2bf70593c315554c23218ef41db6",
+  "tier": "mock_data",
+  "notes": "Counts rows by GENDER. Original is a bare SQL fragment (select count(GENDER) from customers) with no PROC SQL boundary and an external `customers` table. Wrapped the author's query in PROC SQL/QUIT and supplied a 5-row CUSTOMERS table (GENDER column) in autoexec so the COUNT runs standalone. Output: 5."
+}
